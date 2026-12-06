@@ -1,4 +1,4 @@
-# bunshin.dev — Website Spec
+# bunshn.dev — Website Spec
 
 Marketing and docs site for **Bunshn**, the native Rust desktop app for running coding agents
 (source: [Bunshn/bunshn](https://github.com/Bunshn/bunshn)).
@@ -6,7 +6,7 @@ Marketing and docs site for **Bunshn**, the native Rust desktop app for running 
 ## Hosting
 
 - GitHub Pages, repo `Bunshn/bunshn.github.io`, served from `main` branch root.
-- Custom domain `bunshin.dev` (see `CNAME`), HTTPS enforced.
+- Custom domain `bunshn.dev` (see `CNAME`), HTTPS enforced.
 - DNS (at the registrar):
   - Apex `A` records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
   - Apex `AAAA` records: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
@@ -21,6 +21,15 @@ Marketing and docs site for **Bunshn**, the native Rust desktop app for running 
 - British English.
 - Light and dark themes via `prefers-color-scheme`.
 - Works at phone width; accessible (semantic HTML, alt text, contrast AA).
+
+## Brand
+
+- Mark: a prompt chevron with two fading clones (分身, "body double": one you, many agents) on an
+  ink tile. Source: `favicon.svg`. Replaces the app's old tern icon.
+- Wordmark: lowercase `bunshn` beside the mark; "Bunshn" in running text.
+- Colour: vermilion on Catppuccin ink. Mark `#ff5f3a`; UI accent `#ff6b47` on dark, `#b9331a` on
+  light (both AA for text).
+- Type: system UI font, monospace for labels and code.
 
 ## Pages
 
@@ -44,6 +53,6 @@ Blog, analytics, newsletter sign-up, i18n.
 
 ## Done when
 
-- `https://bunshin.dev` serves the home page over HTTPS.
+- `https://bunshn.dev` serves the home page over HTTPS.
 - Download links resolve to the latest GitHub release.
 - Lighthouse performance and accessibility ≥ 95.
