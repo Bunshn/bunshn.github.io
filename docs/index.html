@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docs · Bunshn</title>
+<meta name="description" content="Get started with Bunshn: what you need, how to build and run it, and where the reference docs live.">
+<meta name="theme-color" content="#1e1e2e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#eff1f5" media="(prefers-color-scheme: light)">
+<link rel="icon" href="https://bunshn.dev/brand/logo/bunshn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://bunshn.dev/brand/brand.css">
+<style>main { padding-top: 56px; padding-bottom: 72px; }</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Bunshn home"><img src="https://bunshn.dev/brand/logo/bunshn.svg" alt="" width="28" height="28">bunshn</a>
+    <nav aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/docs/" aria-current="page">Docs</a>
+      <a href="https://github.com/Bunshn/bunshn">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap prose">
+  <h1>Docs</h1>
+  <p class="lede">Get Bunshn running, then follow the links to the reference docs in the repository.</p>
+
+  <h2 id="need">What you need</h2>
+  <ul>
+    <li><a href="https://rustup.rs">Rust</a>. The pinned toolchain installs itself on first build.</li>
+    <li><code>git</code> on your <code>PATH</code>.</li>
+    <li>The agent CLIs you want to use, on your <code>PATH</code>: <code>claude</code>, <code>codex</code>, <code>opencode</code>, <code>grok</code>. Bunshn uses your own logins and subscriptions.</li>
+    <li>On Windows: the Visual Studio C++ Build Tools with the Windows SDK, plus CMake.</li>
+  </ul>
+
+  <h2 id="build">Build and run</h2>
+<pre class="term"><code><span class="p">$ </span>git clone https://github.com/Bunshn/bunshn
+<span class="p">$ </span>cd bunshn && cargo build --release
+<span class="p">$ </span>target/release/bunshn-desktop</code></pre>
+  <p>The desktop app starts its own server; there is nothing else to run. Prebuilt downloads, when available, are on the <a href="https://github.com/Bunshn/bunshn/releases/latest">releases page</a>.</p>
+  <p>Or hand it to a coding agent:</p>
+  <blockquote><p>Build and run Bunshn from this repository. Follow docs/DEVELOPING.md: install any missing prerequisites, run <code>cargo build --release</code>, then start <code>target/release/bunshn-desktop</code>, and tell me which agent CLIs it found.</p></blockquote>
+
+  <h2 id="first">First thread</h2>
+  <ol>
+    <li>Add a project: the folder you want agents to work in.</li>
+    <li>Start a new thread (<code>Ctrl+N</code>), pick the agent, model and permission mode in the composer, and send a prompt.</li>
+    <li>When the agent asks to run a tool, <code>Enter</code> allows and <code>Esc</code> denies.</li>
+    <li>Review the changes in the diff panel; every turn has a checkpoint you can revert to.</li>
+  </ol>
+
+  <h2 id="reference">Reference</h2>
+  <table>
+    <tr><th>Doc</th><th>What it covers</th></tr>
+    <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/DEVELOPING.md">Developing</a></td><td>Prerequisites, building, running and testing from source</td></tr>
+    <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/agent-tools.md">Agent tools and automations</a></td><td>How agents start, message and wait on other threads</td></tr>
+    <tr><td><a href="https://github.com/Bunshn/bunshn/tree/main/docs/providers">Providers</a></td><td>How Bunshn drives Claude Code, Codex, OpenCode and Grok Build</td></tr>
+    <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/TESTING.md">Testing</a></td><td>A hands-on test script and review guide</td></tr>
+    <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/RELEASING.md">Releasing</a></td><td>Versioning and how releases are cut</td></tr>
+    <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/PLAN.md">Plan</a></td><td>Product and architecture plan</td></tr>
+    <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/ABOUT.md">About</a></td><td>Inspiration, licences and acknowledgements</td></tr>
+    <tr><td><a href="https://bunshn.dev/brand/">Brand</a></td><td>Colours, type, logo and web components</td></tr>
+  </table>
+
+  <h2 id="help">Help</h2>
+  <p>See <a href="https://github.com/Bunshn/bunshn/blob/main/SUPPORT.md">Support</a> for where to ask, <a href="https://github.com/Bunshn/bunshn/blob/main/CONTRIBUTING.md">Contributing</a> to send a change, and the <a href="https://github.com/Bunshn/bunshn/blob/main/SECURITY.md">security policy</a> to report a vulnerability.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Bunshn contributors · MIT or Apache-2.0</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/Bunshn/bunshn">GitHub</a>
+      <a href="/docs/">Docs</a>
+      <a href="https://github.com/Bunshn/bunshn/blob/main/SECURITY.md">Security</a>
+      <a href="https://github.com/Bunshn/bunshn/blob/main/LICENSE-MIT">Licence</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

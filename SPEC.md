@@ -25,11 +25,12 @@ Marketing and docs site for **Bunshn**, the native Rust desktop app for running 
 ## Brand
 
 - Mark: a prompt chevron with two fading clones (分身, "body double": one you, many agents) on an
-  ink tile. Source: `favicon.svg`. Replaces the app's old tern icon.
+  ink tile. Source: `logo/bunshn.svg` in github.com/Bunshn/brand. Replaces the app's old tern icon.
 - Wordmark: lowercase `bunshn` beside the mark; "Bunshn" in running text.
-- Colour: vermilion on Catppuccin ink. Mark `#ff5f3a`; UI accent `#ff6b47` on dark, `#b9331a` on
-  light (both AA for text).
-- Type: system UI font, monospace for labels and code.
+- All of it (colours, fonts, logo, base elements, header, buttons, code, footer) comes from
+  github.com/Bunshn/brand: every page links `https://bunshn.dev/brand/brand.css` and adds only its
+  own layout. Guide: https://bunshn.dev/brand/. Never hard-code a colour or font here.
+- Colour: vermilion on Catppuccin ink. Type: Inter, JetBrains Mono for labels and code.
 
 ## Pages
 
@@ -45,7 +46,7 @@ Marketing and docs site for **Bunshn**, the native Rust desktop app for running 
    - Footer: GitHub, licence (MIT or Apache-2.0), security policy link.
 2. **Download (`/download/`)** — latest release per platform, linking to GitHub Releases;
    build-from-source steps as fallback.
-3. **Docs (`/docs/`)** — later; start by linking to the repo's `docs/`.
+3. **Docs (`/docs/`)** — getting started, plus links to the reference docs in the repo's `docs/`.
 
 ## Out of scope (for now)
 
