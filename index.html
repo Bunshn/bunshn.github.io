@@ -28,12 +28,16 @@
 <main>
   <section class="hero">
     <div class="wrap">
-      <h1>Bunshn</h1>
-      <p class="lede">A meta harness for coding agents: run Claude Code, Codex, OpenCode and Grok Build from one desktop app. Bring your own harness and subscriptions.</p>
+      <p class="eyebrow">Bunshn · a meta harness for coding agents</p>
+      <h1>Every coding agent, in one native app</h1>
+      <p class="lede">Run Claude Code, Codex, OpenCode and Grok Build side by side from one desktop app. Bring your own harness and subscriptions.</p>
       <div class="btns">
         <a class="btn primary" href="https://github.com/Bunshn/bunshn/releases/latest">Download</a>
         <a class="btn" href="https://github.com/Bunshn/bunshn">GitHub</a>
       </div>
+      <ul class="chips" aria-label="Supported agents">
+        <li>Claude Code</li><li>Codex</li><li>OpenCode</li><li>Grok Build</li>
+      </ul>
       <picture>
         <source srcset="assets/main-dark.webp" media="(prefers-color-scheme: dark)">
         <img class="shot" src="assets/main-light.webp" width="1600" height="1002" alt="Bunshn with threads grouped by status, an agent's reply with a code fix, and the Context panel showing cost per turn and context use.">
@@ -41,33 +45,44 @@
     </div>
   </section>
 
-  <section id="why">
+  <section id="why" class="band">
     <div class="wrap">
-      <h2>Why Rust</h2>
-      <p class="lede">Bunshn is written in Rust with a GPU-drawn interface. There's no Electron or web view, so it stays fast and light with many agents running.</p>
+      <div class="head">
+        <p class="eyebrow">Why Rust</p>
+        <h2>Fast and light, with many agents running</h2>
+      </div>
+      <div class="cards three">
+        <div class="card"><h3>Native</h3><p>Written in Rust from the server to the window. No Electron and no web view.</p></div>
+        <div class="card"><h3>GPU-drawn</h3><p>The interface is drawn on the GPU, so long threads and big diffs stay smooth.</p></div>
+        <div class="card"><h3>Light</h3><p>Low memory and CPU use, so your machine's power goes to the agents.</p></div>
+      </div>
     </div>
   </section>
 
   <section id="features">
     <div class="wrap">
-      <h2>Features</h2>
-      <dl class="feats">
-        <dt>Agents</dt><dd>Claude Code, Codex, OpenCode and Grok Build. Switch agent or model mid-thread.</dd>
-        <dt>Approvals</dt><dd>Approve or deny tool calls. Stop and resume a turn.</dd>
-        <dt>Checkpoints</dt><dd>One per turn. Revert a file or rewind the thread.</dd>
-        <dt>Diffs</dt><dd>Per turn or for the whole thread, unified or split.</dd>
-        <dt>Git</dt><dd>A worktree per thread. Commit, push and open a pull request.</dd>
-        <dt>Threads</dt><dd>Child threads and forks. Agents can start, message and wait on other threads.</dd>
-        <dt>Automations</dt><dd>Send a prompt on a timer, or when a child thread finishes or needs approval.</dd>
-        <dt>Code</dt><dd>Language-server diagnostics, a code map and symbol search, also available to agents.</dd>
-        <dt>Files</dt><dd>File tree and viewer with uncommitted changes marked.</dd>
-        <dt>Terminal</dt><dd>One per thread.</dd>
-        <dt>Chat</dt><dd>Markdown, Mermaid and PlantUML diagrams, SVG and HTML previews.</dd>
-        <dt>Usage</dt><dd>Tokens, cost, duration and context per turn. Cost only where the agent reports it.</dd>
-        <dt>Overview</dt><dd>Every thread on one timeline, including time spent waiting on you.</dd>
-        <dt>Remote</dt><dd>Run agents on another machine over QUIC or SSH.</dd>
-        <dt>Dictation</dt><dd>Local speech to text.</dd>
-      </dl>
+      <div class="head">
+        <p class="eyebrow">Features</p>
+        <h2>Everything around the agent, built in</h2>
+        <p class="lede">Review, git, terminals and code tools sit beside the chat, so a thread goes from prompt to pull request in one window.</p>
+      </div>
+      <div class="cards">
+        <div class="card"><h3>Agents</h3><p>Claude Code, Codex, OpenCode and Grok Build. Switch agent or model mid-thread.</p></div>
+        <div class="card"><h3>Approvals</h3><p>Approve or deny tool calls. Stop and resume a turn.</p></div>
+        <div class="card"><h3>Checkpoints</h3><p>One per turn. Revert a file or rewind the thread.</p></div>
+        <div class="card"><h3>Diffs</h3><p>Per turn or for the whole thread, unified or split.</p></div>
+        <div class="card"><h3>Git</h3><p>A worktree per thread. Commit, push and open a pull request.</p></div>
+        <div class="card"><h3>Threads</h3><p>Child threads and forks. Agents can start, message and wait on other threads.</p></div>
+        <div class="card"><h3>Automations</h3><p>Send a prompt on a timer, or when a child thread finishes or needs approval.</p></div>
+        <div class="card"><h3>Code</h3><p>Language-server diagnostics, a code map and symbol search, also available to agents.</p></div>
+        <div class="card"><h3>Files</h3><p>File tree and viewer with uncommitted changes marked.</p></div>
+        <div class="card"><h3>Terminal</h3><p>One per thread.</p></div>
+        <div class="card"><h3>Chat</h3><p>Markdown, Mermaid and PlantUML diagrams, SVG and HTML previews.</p></div>
+        <div class="card"><h3>Usage</h3><p>Tokens, cost, duration and context per turn. Cost only where the agent reports it.</p></div>
+        <div class="card"><h3>Overview</h3><p>Every thread on one timeline, including time spent waiting on you.</p></div>
+        <div class="card"><h3>Remote</h3><p>Run agents on another machine over QUIC or SSH.</p></div>
+        <div class="card"><h3>Dictation</h3><p>Local speech to text.</p></div>
+      </div>
       <picture>
         <source srcset="assets/overview-dark.webp" media="(prefers-color-scheme: dark)">
         <img class="shot" src="assets/overview-light.webp" width="1600" height="1002" loading="lazy" alt="Overview: every thread on a timeline grouped by project, with totals for agents working, time blocked on you and spend, and a per-thread inspector.">
@@ -75,46 +90,65 @@
     </div>
   </section>
 
-  <section id="mobile">
-    <div class="wrap">
-      <h2>Mobile</h2>
-      <p class="lede">An Android companion app. Follow your agent threads from your phone, send prompts by text or voice, and answer approvals.</p>
-      <dl class="feats">
-        <dt>Pairing</dt><dd>Scan the QR code in the desktop's Settings &gt; Environments.</dd>
-        <dt>Threads</dt><dd>Projects and threads with live status. Reconnects by itself and catches up on what it missed.</dd>
-        <dt>Control</dt><dd>Send, stop, start a new thread, allow or deny tool calls.</dd>
-        <dt>Notifications</dt><dd>When a thread needs approval or finishes, even with the app closed.</dd>
-        <dt>Voice</dt><dd>Dictate prompts and have replies read aloud. Your desktop does the speech work.</dd>
-      </dl>
-      <p>Native Kotlin screens on a shared Rust core. Android only for now; iOS is planned. Pair only over networks you trust, such as your LAN or Tailscale.</p>
-      <div class="btns">
-        <a class="btn primary" href="https://github.com/Bunshn/mobile/releases">Download APK</a>
-        <a class="btn" href="https://github.com/Bunshn/mobile">GitHub</a>
+  <section id="mobile" class="band">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Mobile</p>
+        <h2>Your agents, in your pocket</h2>
+        <p class="lede">An Android companion app. Follow your threads from your phone, send prompts by text or voice, and answer approvals.</p>
+        <ul class="ticks">
+          <li><b>Pairing.</b> Scan the QR code in the desktop's Settings &gt; Environments.</li>
+          <li><b>Threads.</b> Live status. Reconnects by itself and catches up on what it missed.</li>
+          <li><b>Control.</b> Send, stop, start a new thread, allow or deny tool calls.</li>
+          <li><b>Notifications.</b> When a thread needs approval or finishes, even with the app closed.</li>
+          <li><b>Voice.</b> Dictate prompts and have replies read aloud. Your desktop does the speech work.</li>
+        </ul>
+        <p class="note">Native Kotlin screens on a shared Rust core. Android only for now; iOS is planned. Pair only over networks you trust, such as your LAN or Tailscale.</p>
+        <div class="btns">
+          <a class="btn primary" href="https://github.com/Bunshn/mobile/releases">Download APK</a>
+          <a class="btn" href="https://github.com/Bunshn/mobile">GitHub</a>
+        </div>
       </div>
       <div class="phones">
         <picture>
           <source srcset="assets/mobile-list-dark.webp" media="(prefers-color-scheme: dark)">
-          <img class="shot" src="assets/mobile-list-light.webp" width="540" height="1200" loading="lazy" alt="Threads grouped by project, one marked Needs you and one Working.">
+          <img src="assets/mobile-list-light.webp" width="540" height="1200" loading="lazy" alt="Threads grouped by project, one marked Needs you and one Working.">
         </picture>
         <picture>
           <source srcset="assets/mobile-chat-dark.webp" media="(prefers-color-scheme: dark)">
-          <img class="shot" src="assets/mobile-chat-light.webp" width="540" height="1200" loading="lazy" alt="A finished thread: the prompt, the agent's reply listing the changed files, and the voice button.">
+          <img src="assets/mobile-chat-light.webp" width="540" height="1200" loading="lazy" alt="A finished thread: the prompt, the agent's reply listing the changed files, and the voice button.">
         </picture>
         <picture>
           <source srcset="assets/mobile-approval-dark.webp" media="(prefers-color-scheme: dark)">
-          <img class="shot" src="assets/mobile-approval-light.webp" width="540" height="1200" loading="lazy" alt="The agent asks to run cargo add tower-governor, with Allow and Deny buttons.">
+          <img src="assets/mobile-approval-light.webp" width="540" height="1200" loading="lazy" alt="The agent asks to run cargo add tower-governor, with Allow and Deny buttons.">
         </picture>
       </div>
     </div>
   </section>
 
   <section id="build">
-    <div class="wrap">
-      <h2>Build from source</h2>
-      <p>Needs <a href="https://rustup.rs">Rust</a>, <code>git</code> and the agent CLIs you use. On Windows, also the C++ Build Tools and CMake.</p>
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Build from source</p>
+        <h2>Three commands</h2>
+        <p>Needs <a href="https://rustup.rs">Rust</a>, <code>git</code> and the agent CLIs you use. On Windows, also the C++ Build Tools and CMake.</p>
+        <p>More in the <a href="/docs/">docs</a>.</p>
+      </div>
 <pre class="term"><code><span class="p">$ </span>git clone https://github.com/Bunshn/bunshn
 <span class="p">$ </span>cd bunshn && cargo build --release
 <span class="p">$ </span>target/release/bunshn-desktop</code></pre>
+    </div>
+  </section>
+
+  <section class="cta band">
+    <div class="wrap">
+      <img src="https://bunshn.dev/brand/logo/bunshn.svg" alt="" width="56" height="56" loading="lazy">
+      <h2>One you, many agents</h2>
+      <p class="lede">Free and open source, under MIT or Apache-2.0.</p>
+      <div class="btns">
+        <a class="btn primary" href="https://github.com/Bunshn/bunshn/releases/latest">Download</a>
+        <a class="btn" href="/docs/">Read the docs</a>
+      </div>
     </div>
   </section>
 </main>
