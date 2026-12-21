@@ -30,7 +30,7 @@ Marketing and docs site for **Bunshn**, the native Rust desktop app for running 
 - All of it (colours, fonts, logo, base elements, header, buttons, code, footer) comes from
   github.com/Bunshn/brand: every page links `https://bunshn.dev/brand/brand.css` and adds only its
   own layout. Guide: https://bunshn.dev/brand/. Never hard-code a colour or font here.
-- Colour: vermilion on Catppuccin ink. Type: Inter, JetBrains Mono for labels and code.
+- Colour: vermilion on indigo ink (the Ai palette). Type: Inter, JetBrains Mono for labels and code.
 
 ## Pages
 
