@@ -41,7 +41,7 @@ Marketing and docs site for **Bunshn**, the native Rust desktop app for running 
    - Feature grid, from the README "What it does": every agent in one place, review every
      change, git built in, threads that work together, understands your code, tools beside the
      chat, rich chat, overview, remote machines, dictation.
-   - "Why native": Rust, GPU-drawn UI, no Electron/web view, low memory and CPU.
+   - "Why native": Rust, GPU-drawn UI, no Electron, low memory and CPU.
    - Mobile: the Android companion app ([Bunshn/mobile](https://github.com/Bunshn/mobile)), what
      it does, and a link to its releases.
    - Supported agents: Claude Code, Codex, OpenCode, Grok Build.
