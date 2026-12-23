@@ -57,5 +57,6 @@ Blog, analytics, newsletter sign-up, i18n.
 ## Done when
 
 - `https://bunshn.dev` serves the home page over HTTPS.
-- Download links resolve to the latest GitHub release.
+- Download links resolve to the latest GitHub release; the home page's "Dev build" section (`dev-build.js`)
+  resolves to the newest dev build.
 - Lighthouse performance and accessibility ≥ 95.

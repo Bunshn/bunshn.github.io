@@ -10,6 +10,7 @@
 <link rel="icon" href="https://bunshn.dev/brand/logo/bunshn.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://bunshn.dev/brand/brand.css">
 <link rel="stylesheet" href="style.css">
+<script type="module" src="dev-build.js"></script>
 </head>
 <body>
 
@@ -35,6 +36,7 @@
         <a class="btn primary" href="https://github.com/Bunshn/bunshn/releases/latest">Download for Windows</a>
         <a class="btn" href="https://github.com/Bunshn/bunshn">GitHub</a>
       </div>
+      <p class="note">Want the newest changes, or Linux? <a href="#dev">Get the dev build</a>.</p>
       <ul class="chips" aria-label="Supported agents">
         <li>Claude Code</li><li>Codex</li><li>OpenCode</li><li>Grok Build</li>
       </ul>
@@ -122,7 +124,20 @@
     </div>
   </section>
 
-  <section id="build">
+  <section id="dev">
+    <div class="wrap">
+      <p class="eyebrow">Dev build</p>
+      <h2>Try what comes next</h2>
+      <p class="lede">Built from the newest changes, for Windows and Linux. Expect rough edges.</p>
+      <p id="dev-version">See the pre-releases on GitHub.</p>
+      <div class="btns">
+        <a class="btn" href="https://github.com/Bunshn/bunshn/releases">All releases</a>
+      </div>
+      <p class="note">It uses the same threads and settings as the release, and going back to an older version may not work: copy <code>%APPDATA%\bunshn</code> (Linux: <code>~/.local/share/bunshn</code>) first. Not signed yet, so Windows warns before it runs.</p>
+    </div>
+  </section>
+
+  <section id="build" class="band">
     <div class="wrap split">
       <div>
         <p class="eyebrow">Build from source</p>
@@ -136,7 +151,7 @@
     </div>
   </section>
 
-  <section class="cta band">
+  <section class="cta">
     <div class="wrap">
       <img src="https://bunshn.dev/brand/logo/bunshn.svg" alt="" width="56" height="56" loading="lazy">
       <h2>One you, many agents</h2>

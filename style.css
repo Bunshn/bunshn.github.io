@@ -16,6 +16,7 @@ section { padding: clamp(56px, 9vw, 104px) 0; }
 .hero h1 { font-size: clamp(2.3rem, 6.4vw, 4.2rem); letter-spacing: -.035em; max-width: 13em; margin-inline: auto; }
 .hero .lede { margin: 0 auto 28px; }
 .hero .btns { justify-content: center; }
+.hero .btns + .note { margin: 16px 0 0; }
 .hero .shot { box-shadow: 0 30px 80px -30px rgb(0 0 0 / .45), 0 0 140px -30px color-mix(in srgb, var(--bunshn-brand) 45%, transparent); }
 .chips { list-style: none; margin: 26px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .chips li { font: 500 .78rem/1 var(--bunshn-font-mono); color: var(--bunshn-muted-fg); padding: 8px 12px; border: 1px solid var(--bunshn-border); border-radius: 999px; background: var(--bunshn-background); }
@@ -49,6 +50,9 @@ section { padding: clamp(56px, 9vw, 104px) 0; }
 .phones img { width: 100%; border: 5px solid var(--bunshn-accent); border-radius: 26px; box-shadow: 0 24px 50px -24px rgb(0 0 0 / .5); }
 .phones picture:nth-child(2) { translate: 0 -28px; }
 @media (max-width: 560px) { .phones { grid-template-columns: repeat(3, 62vw); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; } .phones picture { scroll-snap-align: start; } .phones picture:nth-child(2) { translate: none; } }
+
+/* dev build */
+#dev .note { max-width: 44em; margin: 20px 0 0; }
 
 /* closing call to action */
 .cta { text-align: center; border-bottom: 0; }
