@@ -1,0 +1,34 @@
+// What the home page and /dev/ share: the releases, newest first, and a build's download buttons.
+const kinds = [
+  ["-windows-x86_64-setup.exe", "Windows installer"],
+  ["-windows-x86_64.zip", "Windows zip"],
+  ["-linux-x86_64.deb", "Linux .deb"],
+  ["-linux-x86_64.tar.gz", "Linux tar.gz"],
+];
+
+export async function releases() {
+  const res = await fetch("https://api.github.com/repos/Bunshn/bunshn/releases?per_page=100");
+  if (!res.ok) throw new Error(`GitHub API: ${res.status}`);
+  // GitHub does not list them by date: dev.9 can come before dev.12.
+  return (await res.json()).sort((a, b) => b.published_at.localeCompare(a.published_at));
+}
+
+export function link(href, text) {
+  const a = document.createElement("a");
+  a.href = href;
+  a.textContent = text;
+  return a;
+}
+
+export const downloads = (release) => kinds.flatMap(([end, label]) => {
+  const asset = release.assets.find((a) => a.name.endsWith(end));
+  if (!asset) return [];
+  const a = link(asset.browser_download_url, label);
+  a.className = "btn";
+  return [a];
+});
+
+export const version = (release) => release.tag_name.replace(/^v/, "");
+
+export const date = (release) =>
+  new Date(release.published_at).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });

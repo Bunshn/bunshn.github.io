@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dev builds · Bunshn</title>
+<meta name="description" content="The newest Bunshn dev build and what changed since the latest release.">
+<meta name="theme-color" content="#141b26" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+<link rel="icon" href="https://bunshn.dev/brand/logo/bunshn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://bunshn.dev/brand/brand.css">
+<style>
+main.wrap { padding-top: 56px; padding-bottom: 72px; }
+#warning, section > p, #latest h2 + p { color: var(--bunshn-muted-fg); font-size: .9rem; }
+#warning { margin-top: 20px; }
+#log section { border-top: 1px solid var(--bunshn-border); margin-top: 40px; }
+#log h2 { margin-bottom: .2em; }
+#log li { overflow-wrap: anywhere; }
+</style>
+<script type="module" src="dev.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="Bunshn home"><img src="https://bunshn.dev/brand/logo/bunshn.svg" alt="" width="28" height="28">bunshn</a>
+    <nav aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/docs/">Docs</a>
+      <a href="https://github.com/Bunshn/bunshn">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap"><div class="prose">
+  <h1>Dev builds</h1>
+  <p class="lede">Built from the newest changes, for Windows and Linux. Here is what is in them that the latest release does not have yet.</p>
+
+  <div id="latest">
+    <p><a href="https://github.com/Bunshn/bunshn/releases">See the dev builds on GitHub</a>.</p>
+  </div>
+  <p id="warning">A dev build uses the same threads and settings as the release, and going back to an older version may not work: copy <code>%APPDATA%\bunshn</code> (Linux: <code>~/.local/share/bunshn</code>) first. Not signed yet, so Windows warns before it runs.</p>
+
+  <div id="log"></div>
+</div></main>
+
+<footer>
+  <div class="wrap">
+    <span>© Bunshn contributors · MIT or Apache-2.0</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/Bunshn/bunshn">GitHub</a>
+      <a href="/docs/">Docs</a>
+      <a href="https://github.com/Bunshn/bunshn/blob/main/SECURITY.md">Security</a>
+      <a href="https://github.com/Bunshn/bunshn/blob/main/LICENSE-MIT">Licence</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

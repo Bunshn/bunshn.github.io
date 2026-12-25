@@ -49,6 +49,8 @@ Marketing and docs site for **Bunshn**, the native Rust desktop app for running 
 2. **Download (`/download/`)** — latest release per platform, linking to GitHub Releases;
    build-from-source steps as fallback.
 3. **Docs (`/docs/`)** — getting started, plus links to the reference docs in the repo's `docs/`.
+4. **Dev builds (`/dev/`)** — the newest dev build and the changelog of every dev build since the
+   latest release, read from the GitHub releases API in the browser (`releases.js`, `dev/dev.js`).
 
 ## Out of scope (for now)
 
