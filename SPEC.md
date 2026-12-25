@@ -42,8 +42,8 @@ Marketing and docs site for **Bunshn**, the native Rust desktop app for running 
      change, git built in, threads that work together, understands your code, tools beside the
      chat, rich chat, overview, remote machines, dictation.
    - "Why native": Rust, GPU-drawn UI, no Electron, low memory and CPU.
-   - Mobile: the Android companion app ([Bunshn/mobile](https://github.com/Bunshn/mobile)), what
-     it does, and a link to its releases.
+   - Mobile: the Android companion app (`mobile/` in `Bunshn/bunshn`), what it does, and its newest
+     release and dev build, tagged `mobile-v*` there (`mobile-build.js`).
    - Supported agents: Claude Code, Codex, OpenCode, Grok Build.
    - Footer: GitHub, licence (MIT or Apache-2.0), security policy link.
 2. **Download (`/download/`)** — latest release per platform, linking to GitHub Releases;

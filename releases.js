@@ -10,11 +10,17 @@ const kinds = [
 // One repository releases both: the desktop as v1.2.3, the phone app as mobile-v1.2.3.
 const tags = { desktop: /^v\d/, mobile: /^mobile-v\d/ };
 
-export async function releases(product = "desktop") {
+// Asked once for the whole page: GitHub allows an address few requests an hour.
+let list;
+async function fetchList() {
   const res = await fetch("https://api.github.com/repos/Bunshn/bunshn/releases?per_page=100");
   if (!res.ok) throw new Error(`GitHub API: ${res.status}`);
+  return res.json();
+}
+
+export async function releases(product = "desktop") {
   // GitHub does not list them by date: dev.9 can come before dev.12.
-  const all = (await res.json()).filter((r) => tags[product].test(r.tag_name));
+  const all = (await (list ??= fetchList())).filter((r) => tags[product].test(r.tag_name));
   return all.sort((a, b) => b.published_at.localeCompare(a.published_at));
 }
 

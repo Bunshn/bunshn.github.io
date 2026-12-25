@@ -17,6 +17,7 @@ section { padding: clamp(56px, 9vw, 104px) 0; }
 .hero .lede { margin: 0 auto 28px; }
 .hero .btns { justify-content: center; }
 .hero .btns + .note { margin: 16px 0 0; }
+#mobile .btns + .note { margin-top: 16px; }
 .hero .shown { margin: 12px 0 0; }
 .hero .shot { box-shadow: 0 30px 80px -30px rgb(0 0 0 / .45), 0 0 140px -30px color-mix(in srgb, var(--bunshn-brand) 45%, transparent); }
 .chips { list-style: none; margin: 26px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
