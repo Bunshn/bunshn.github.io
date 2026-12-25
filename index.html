@@ -70,11 +70,12 @@
       </div>
       <div class="cards">
         <div class="card"><h3>Agents</h3><p>Claude Code, Codex, OpenCode and Grok Build. Switch agent or model mid-thread.</p></div>
-        <div class="card"><h3>Approvals</h3><p>Approve or deny tool calls. Stop and resume a turn.</p></div>
+        <div class="card"><h3>Approvals</h3><p>Approve or deny tool calls and answer the agent's questions. Stop and resume a turn.</p></div>
+        <div class="card"><h3>Queue</h3><p>Write the next prompts while a turn runs. Edit or cancel them before they go.</p></div>
         <div class="card"><h3>Checkpoints</h3><p>One per turn. Revert a file or rewind the thread.</p></div>
         <div class="card"><h3>Diffs</h3><p>Per turn or for the whole thread, unified or split.</p></div>
         <div class="card"><h3>Git</h3><p>A worktree per thread. Commit, push and open a pull request on GitHub, GitLab or Bitbucket, with no extra tools.</p></div>
-        <div class="card"><h3>Threads</h3><p>Sub-threads and forks. Agents can start, message and wait on other threads.</p></div>
+        <div class="card"><h3>Threads</h3><p>Sub-threads, shown as cards in the parent's chat, and forks. Agents can start, message and wait on other threads.</p></div>
         <div class="card"><h3>Automations</h3><p>Send a prompt on a timer, or when a sub-thread finishes or needs approval.</p></div>
         <div class="card"><h3>Code</h3><p>Language-server diagnostics, a code map and symbol search, also available to agents.</p></div>
         <div class="card"><h3>Files</h3><p>File tree and viewer with uncommitted changes marked.</p></div>
@@ -82,6 +83,8 @@
         <div class="card"><h3>Chat</h3><p>Markdown, Mermaid diagrams, SVG and HTML previews.</p></div>
         <div class="card"><h3>Usage</h3><p>Tokens, cost, duration and context per turn. Cost only where the agent reports it.</p></div>
         <div class="card"><h3>Overview</h3><p>Every thread on one timeline, including time spent waiting on you.</p></div>
+        <div class="card"><h3>Notifications</h3><p>Windows tells you when an agent needs you, or also when a turn finishes.</p></div>
+        <div class="card"><h3>Drafts</h3><p>Unsent text stays with its thread, also after a restart.</p></div>
         <div class="card"><h3>Remote</h3><p>Run agents on another machine over QUIC or SSH.</p></div>
         <div class="card"><h3>Dictation</h3><p>Local speech to text.</p></div>
       </div>
@@ -101,7 +104,7 @@
         <ul class="ticks">
           <li><b>Pairing.</b> Scan the QR code in the desktop's Settings &gt; Environments.</li>
           <li><b>Threads.</b> Live status. Reconnects by itself and catches up on what it missed.</li>
-          <li><b>Control.</b> Send, stop, start a new thread, allow or deny tool calls.</li>
+          <li><b>Control.</b> Send, stop, start a new thread, allow or deny tool calls, answer questions.</li>
           <li><b>Notifications.</b> When a thread needs approval or finishes, even with the app closed.</li>
           <li><b>Voice.</b> Dictate prompts and have replies read aloud. Your desktop does the speech work.</li>
         </ul>
@@ -128,7 +131,7 @@
     <div class="wrap">
       <p class="eyebrow">Dev build</p>
       <h2>Try what comes next</h2>
-      <p class="lede">Built from the newest changes, for Windows and Linux. Expect rough edges.</p>
+      <p class="lede">Built from the newest changes, for Windows and Linux, with installers. It updates itself to newer dev builds (the Linux <code>.deb</code> only says when there is one). Expect rough edges: on Linux, dictation, notifications and HTML previews are missing.</p>
       <p id="dev-version">See the pre-releases on GitHub.</p>
       <div class="btns">
         <a class="btn" href="https://github.com/Bunshn/bunshn/releases">All releases</a>

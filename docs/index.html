@@ -37,7 +37,7 @@
   </ol>
   <p>Where Smart App Control is on (Settings &gt; Windows Security &gt; App &amp; browser control), Windows blocks every unsigned program it does not know, so Bunshn cannot run there yet.</p>
   <p>To update, quit Bunshn from its tray icon, then unpack and start the new version. Your threads and settings are kept.</p>
-  <p>For the newest changes, or for Linux, there is a <a href="/#dev">dev build</a>.</p>
+  <p>For the newest changes, or for Linux, there is a <a href="/#dev">dev build</a>, which also has an installer and updates itself.</p>
 
   <h2 id="build">Build it yourself</h2>
   <p>You need <a href="https://rustup.rs">Rust</a> (the pinned toolchain installs itself on first build) and, on Windows, the Visual Studio C++ Build Tools with the Windows SDK, plus CMake.</p>
@@ -61,13 +61,14 @@
   <ol>
     <li>Install the app (Android only for now).</li>
     <li>On the desktop, open Settings &gt; Environments and scan the pairing QR code with the phone. A <code>bunshn://pair</code> link or <code>bunshn-server pair</code> also works.</li>
-    <li>Your threads appear with live status. Send prompts, stop turns and answer approvals from the phone.</li>
+    <li>Your threads appear with live status. Send prompts, stop turns and answer approvals and questions from the phone.</li>
   </ol>
   <p>The pairing link holds a secret: treat it like a password, and only pair over networks you trust, such as your LAN or Tailscale.</p>
 
   <h2 id="reference">Reference</h2>
   <table>
     <tr><th>Doc</th><th>What it covers</th></tr>
+    <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/USER_GUIDE.md">User guide</a></td><td>How to use the app, with keyboard shortcuts</td></tr>
     <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/DEVELOPING.md">Developing</a></td><td>Prerequisites, building, running and testing from source</td></tr>
     <tr><td><a href="https://github.com/Bunshn/bunshn/blob/main/docs/agent-tools.md">Agent tools and automations</a></td><td>How agents start, message and wait on other threads</td></tr>
     <tr><td><a href="https://github.com/Bunshn/bunshn/tree/main/docs/providers">Providers</a></td><td>How Bunshn drives Claude Code, Codex, OpenCode and Grok Build</td></tr>

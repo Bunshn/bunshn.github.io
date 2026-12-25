@@ -6,8 +6,9 @@ const kinds = [
   ["-linux-x86_64.deb", "Linux .deb"],
   ["-linux-x86_64.tar.gz", "Linux tar.gz"],
 ];
-const res = await fetch("https://api.github.com/repos/Bunshn/bunshn/releases?per_page=1");
-const [build] = res.ok ? await res.json() : [];
+const res = await fetch("https://api.github.com/repos/Bunshn/bunshn/releases?per_page=100");
+// GitHub does not list them by date: dev.9 can come before dev.12.
+const [build] = res.ok ? (await res.json()).sort((a, b) => b.published_at.localeCompare(a.published_at)) : [];
 if (build?.prerelease) {
   const links = kinds.flatMap(([end, label]) => {
     const asset = build.assets.find((a) => a.name.endsWith(end));
